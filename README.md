@@ -8,7 +8,7 @@ Entry for the [make.fun](https://make.fun/r/41fw6r6c) competition **A Poem for t
 
 ## Usage
 
-Runs natively on Node 22.18+ with zero dependencies and writes a single 454-byte UTF-8 poem to `/output/entry.txt`:
+Runs natively on Node 22.18+ with zero dependencies and writes a single 495-byte UTF-8 poem to `/output/entry.txt`:
 
 ```bash
 node main.ts
